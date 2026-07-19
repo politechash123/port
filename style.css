@@ -5,6 +5,7 @@
 }
 body{
     background-color: #FBF8CC;
+   margin: 20px;
 }
 nav{
     width: 100%;
@@ -133,7 +134,49 @@ header{
 
     }
 
-    .about{
+    .about0{
+             width: 80vw;
+            height: 70vh;
+            display: flex;
+            flex-direction: column;
+
+
+
+        .about1{
+            font-size: 100px;
+            color: #F7F197;
+            margin-bottom: 20px;
+
+        }
+        .about2{
+            width: 50%;
+
+          font-size: 24px;
+            color: #03045E;
+            margin-left: 100px;
+
+        }
+        .list{
+            width: 100%;
+            height: 100%;
+            display: flex;
+            justify-content: space-around;
+           
+            list-style-position: outside;
+        }
+        .list ul{
+             width: 100%;
+            height: 100%;
+             display: flex;
+             flex-direction: column;
+             margin-left: 30%;
+             margin-top: 5%;
+             gap: 20px;
+             font-size: 24px;
+             color: #03045E;
+        }
+
+        
 
 
     }
