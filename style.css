@@ -182,24 +182,99 @@ header{
     }
 
     .work{
+          width: 80vw;
+            height: 70vh;
+
+        .work0{
+            height: 30vh;
+            width: 80vw;
+            display: flex;
+            flex-direction: column;
+
+            .work1{
+                font-size: 100px;
+                color: #F7F197;
+                
+            }
+            .work2{
+                width: 50%;
+                font-size: 24px;
+                color: #03045E;
+                
+            }
+        }
+
         .imgg{
+            height: 40vh;
+            width: 80vw;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-around;
+            .img1 img{
+                width: auto;
+                height: 50%;
+            }
+            .img2 img{
+                width: auto;
+                height: 50%;
+            }
+
 
             .img1{
+                .data{
+                    font-size: 20px;
+                }
 
+                .imgalfa{
+                    color: #03045E;
+                    .case{
+                        font-size: 30px;
+                    }
+                    .info{
+                        width: 20vw;
+                        font-size: 24;
+                    }
+                }
+                
             }
             .img2{
+                data{
+                    font-size: 20px;
+                }
+                .imgalfa{
+                    color: #03045E;
+                    .case{
+                        font-size: 30px;
+                    }
+                    .info{
+                        width: 20vw;
+                        font-size: 24;
+                    }
 
+                }
             }
         }
 
     }
     .connact{
-        .imgbe{
+        height: 30vh;
+        width: 80vw;
+        display: flex;
+        justify-content: flex-start;
+        flex-direction: row;
+        align-items: center;
 
+        .imgbe{
+           height: 30vh;
+        width: 20vw;
+        }
+        .imgbe img{
+           width: 100%;
+           height: auto;
         }
 
         .textCon{
-
+            font-size: 20px;
         }
 
     }
